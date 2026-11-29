@@ -1,6 +1,7 @@
 # Lab 8 Notes: Laravel MVC Demo
 
 Repository: https://github.com/alexkinger/peer-tutoring-laravel-demo
+(I ran out of codespaces credits so I tested this locally and the repo link is above)
 
 ## Part 2: Explore MVC
 
