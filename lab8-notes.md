@@ -3,7 +3,7 @@
 GitHub fork: https://github.com/alexkinger/peer-tutoring-laravel-demo  
 Starter: https://github.com/chinmaythorat92/peer-tutoring-laravel-demo
 
-**Codespaces note:** Creating a Codespace from this fork returned HTTP 402 (monthly free Codespaces usage / budget exhausted for `alexkinger`). I completed the walkthrough locally with the same README steps (`composer install`, `.env`, `key:generate`, SQLite migrate, `php artisan serve`). Screenshots below are from that local run. Once Codespaces budget is available, open a Codespace from the fork and use that link for Canvas.
+**Codespaces note:** I couldn't create a Codespace because I ran out of free credits. I completed the walkthrough locally with the same README steps (`composer install`, `.env`, `key:generate`, SQLite migrate, `php artisan serve`). Screenshots below are from that local run. Once Codespaces budget is available, open a Codespace from the fork and use that link for Canvas.
 
 Local run used for evidence: `http://127.0.0.1:8020`
 
