@@ -1,5 +1,7 @@
 # Lab 8 Notes: Laravel MVC Demo
 
+Repository: https://github.com/alexkinger/peer-tutoring-laravel-demo
+
 ## Part 2: Explore MVC
 
 ### 1. Business purpose
